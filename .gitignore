@@ -1,0 +1,15 @@
+node_modules/
+data/
+*.fixture.sqlite*
+.env
+dist/
+react-dist/
+*.log
+
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Screenshots of failed browser tests
+tests/e2e/failures/
